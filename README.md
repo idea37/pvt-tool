@@ -4,7 +4,7 @@ A portable Windows optimisation app for technicians. One signed `.exe`, no insta
 
 Built for Windows 11 (works on Windows 10), focused on gaming and responsiveness. French and English UI.
 
-> **Status:** v0.1.2 beta
+> **Status:** v0.1.4 beta
 
 ---
 
@@ -26,13 +26,14 @@ Everything is organised into pages in the left menu:
 
 | Page | What it covers |
 | --- | --- |
-| **Overview** | The PC at a glance: recommended order of steps, system info, an attention banner (missing drivers, hot CPU, failing/full disk), and a post-restart check that confirms the tweaks you applied are actually active. |
+| **Overview** | The PC at a glance: recommended order of steps, system info, and an attention banner that flags what to fix — missing drivers, hot CPU, failing/full disk, RAM below its rated speed (XMP/EXPO off), Resizable BAR, Secure Boot, TPM, CPU virtualization and VBS. Plus a post-restart check that confirms the tweaks you applied are actually active. |
 | **Sensors** | Live temperatures, clocks, power and usage read from HWiNFO, updated every second. |
 | **NVIDIA** | Clean driver install with DDU, the Profile Inspector profile that matches the card, driver tweaks, and a one-click reset back to NVIDIA defaults. |
 | **AMD** | Radeon clean-install tools (DDU, Radeon Software Slimmer) and registry tweaks, each with an exact undo. |
 | **Windows** | Privacy and telemetry, useless services, Game DVR, Game Mode, mouse acceleration, svchost grouping, Delivery Optimization, WPBT, hardware-accelerated GPU scheduling, fast startup and more. One-click presets: **Safe / Recommended / Competitive / None**. |
+| **Debloat** | A checklist of the preinstalled Microsoft apps actually present on the PC (Copilot, Teams, built-in games, OEM clutter...). Removes the selected ones for every account; Undo reinstalls them. System apps and the ones people keep (Photos, Store, Xbox...) are never listed. |
 | **Power plan** | Windows, Ryzen and the BOHRV2 gaming plan — the one made for this CPU is marked. |
-| **Network** | Connection check, ping test, DNS and adapter tweaks, each with an undo. |
+| **Network** | Connection check, ping test, a **bufferbloat test** (latency under load, graded A–F) and a **DNS benchmark** (finds and applies the fastest resolver), plus DNS and adapter tweaks — each with an undo. |
 | **Profiles** | Save a whole setup (tweaks + power plan + DNS) to one file and apply it on every PC. |
 | **Apps** | Install the usual apps in one go with winget — official sources, latest versions, no toolbars or extras. |
 | **Tools** | Timer resolution tuning, cleanup, LatencyMon, GoInterruptPolicy, Autoruns, Everything, Eraser, DefenderControl, O&O ShutUp10++, Spicetify, and quick access to the UNDO and Backups folders. |
